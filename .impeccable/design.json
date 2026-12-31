@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-31T09:12:00Z",
+  "title": "Design System: Ramadhan Kamal Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#0f172a",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#f1f5f9",
+          "#ffffff"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Mist Surface",
+        "canonical": "#f8fafc",
+        "tonalRamp": [
+          "#0f172a",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0",
+          "#f8fafc"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#0f172a",
+        "tonalRamp": [
+          "#020617",
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#cbd5e1",
+          "#f1f5f9"
+        ]
+      },
+      "cobalt": {
+        "role": "primary",
+        "displayName": "Signal Cobalt",
+        "canonical": "#2563eb",
+        "tonalRamp": [
+          "#1e3a8a",
+          "#1e40af",
+          "#1d4ed8",
+          "#2563eb",
+          "#3b82f6",
+          "#60a5fa",
+          "#bfdbfe",
+          "#eff6ff"
+        ]
+      },
+      "status-ok": {
+        "role": "tertiary",
+        "displayName": "Availability Green",
+        "canonical": "#16a34a",
+        "tonalRamp": [
+          "#14532d",
+          "#166534",
+          "#15803d",
+          "#16a34a",
+          "#22c55e",
+          "#4ade80",
+          "#bbf7d0",
+          "#f0fdf4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero name (h1) only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings (h2)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project, experience, and education titles (h3)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions, summaries, and bullet lists."
+      },
+      "mono-meta": {
+        "displayName": "Mono Meta",
+        "purpose": "Dates, metrics, GPA, tech tags, and contact links."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-sm",
+        "value": "0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.03)",
+        "purpose": "Subtle hover lift on project cards."
+      },
+      {
+        "name": "shadow-md",
+        "value": "0 6px 24px rgba(15, 23, 42, 0.06)",
+        "purpose": "Hero portrait framing and mobile nav drawer."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-quint",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Button hovers, link color shifts, and card border transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "mobile",
+        "value": "680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary cobalt CTA button used for View Projects and Send an Email.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#projects\">View Projects</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; background: #2563eb; color: #ffffff; padding: 11px 20px; border-radius: 6px; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; text-decoration: none; transition: background-color 0.18s cubic-bezier(0.22, 1, 0.36, 1), transform 0.18s cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-primary:hover { background: #1d4ed8; transform: translateY(-1px); } .ds-btn-primary:focus-visible { outline: 2px solid #2563eb; outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined secondary action paired beside the primary CTA.",
+      "html": "<a class=\"ds-btn-secondary\" href=\"#contact\">Contact Me</a>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; padding: 11px 20px; border-radius: 6px; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-size: 0.95rem; font-weight: 600; text-decoration: none; transition: background-color 0.18s ease, border-color 0.18s ease; } .ds-btn-secondary:hover { background: #f8fafc; border-color: #64748b; } .ds-btn-secondary:focus-visible { outline: 2px solid #2563eb; outline-offset: 3px; }"
+    },
+    {
+      "name": "Featured Badge",
+      "kind": "chip",
+      "refersTo": "tag-badge",
+      "description": "Compact pill badge highlighting featured work.",
+      "html": "<span class=\"ds-badge\">Featured</span>",
+      "css": ".ds-badge { display: inline-flex; align-items: center; font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; font-weight: 500; padding: 3px 9px; border-radius: 999px; background: #eff6ff; color: #1e40af; }"
+    },
+    {
+      "name": "Project Card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "Flat bordered project card with summary, mono tech tags, and explicit bottom links.",
+      "html": "<article class=\"ds-project-card\"><h3>Indonesian Weather Analysis</h3><p>Real-time data pipeline collecting weather data via API and visualizing insights in Tableau.</p><div class=\"ds-tags\"><span>Python</span><span>Tableau</span></div><div class=\"ds-links\"><a href=\"#\">Read on Medium</a></div></article>",
+      "css": ".ds-project-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 28px; font-family: 'Hanken Grotesk', system-ui, sans-serif; transition: border-color 0.2s ease, box-shadow 0.2s ease; } .ds-project-card:hover { border-color: #cbd5e1; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(15, 23, 42, 0.03); } .ds-project-card h3 { margin: 0 0 8px; font-size: 1.25rem; color: #0f172a; } .ds-project-card p { margin: 0 0 16px; color: #475569; line-height: 1.6; } .ds-tags { display: flex; gap: 8px; margin-bottom: 16px; } .ds-tags span { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: #475569; background: #f1f5f9; padding: 4px 10px; border-radius: 5px; } .ds-links { padding-top: 14px; border-top: 1px solid #e2e8f0; } .ds-links a { font-size: 0.92rem; font-weight: 600; color: #2563eb; text-decoration: none; }"
+    },
+    {
+      "name": "Header Contact CTA",
+      "kind": "nav",
+      "refersTo": "nav-cta",
+      "description": "High-contrast navigation action button anchored to the right of the header.",
+      "html": "<a class=\"ds-nav-cta\" href=\"#contact\">Contact</a>",
+      "css": ".ds-nav-cta { display: inline-flex; align-items: center; background: #0f172a; color: #ffffff; padding: 8px 16px; border-radius: 6px; font-family: 'Hanken Grotesk', system-ui, sans-serif; font-size: 0.94rem; font-weight: 600; text-decoration: none; transition: background-color 0.18s ease; } .ds-nav-cta:hover { background: #2563eb; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Clean Engineering Dossier",
+    "overview": "A straightforward, high-craft light-mode portfolio designed for quick recruiter screening across generalist Software Engineering roles. It replaces the previous dark-mode neon-red layout with clear hierarchy, generous breathing room, and verifiable engineering proof front and center.\n\nEvery surface stays calm and predictable so content leads: real metrics, direct links to repositories and case studies, and one-click contact channels. No gimmicks, glowing borders, or hover-only overlays interfere with reading on desktop or mobile.",
+    "keyCharacteristics": [
+      "Pure white canvas alternating with soft slate-tinted bands to separate major sections without heavy boxes.",
+      "Single calm cobalt accent reserved exclusively for primary actions, outbound links, and featured highlights.",
+      "Tabular monospace styling reserved strictly for dates, GPA, quantitative metrics, and compact stack metadata.",
+      "Pre-rendered HTML paired with safe JSON hydration (data/portfolio.json) for zero-build CMS readiness."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "Only interactive links, primary CTAs, and the featured badge use Signal Cobalt (#2563eb); decorative chrome stays strictly neutral slate.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do keep body text contrast above WCAG AA using #0f172a and #475569 on #ffffff or #f8fafc.",
+      "Do keep every project repository and case study directly clickable (including both CNN Face Recognition GitHub repos).",
+      "Do use font-variant-numeric: tabular-nums on all dates, GPA figures, and impact metrics.",
+      "Do update content through data/portfolio.json (or /admin CMS) rather than duplicating markup manually."
+    ],
+    "donts": [
+      "Don't add glowing borders, neon shadows, or dark-mode gradient heroes that compete with content.",
+      "Don't place kickers or eyebrows above headings.",
+      "Don't hide essential outbound links inside hover-only overlays that break on touch devices.",
+      "Don't substitute emojis for UI icons; use crisp inline SVGs matching existing stroke weight (1.75–2px)."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "01cddab79cb324f52aaad37bcd851ce9f5fa2e3c61e64b5fd13309f0f7d6ffcf"
+  }
+}

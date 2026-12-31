@@ -1,0 +1,179 @@
+{
+  "profile": {
+    "name": "Muhamad Ramadhan Kamal",
+    "shortName": "Ramadhan Kamal",
+    "role": "Software Engineer",
+    "availability": "Open to Software Engineering roles",
+    "location": "Lampung, Indonesia",
+    "summary": "Computer Science graduate building full-stack web, mobile, backend, and data systems. Proven experience engineering Alfamidi's enterprise IT asset inspection ecosystem — from 120+ Flask APIs to React dashboards and Flutter field apps.",
+    "about": "I'm a Computer Science graduate from Lampung University (GPA 3.59/4.0), focused on clean architecture, scalable backends, and clear user interfaces. Whether building REST APIs with Flask and PostgreSQL, responsive dashboards in React and TypeScript, cross-platform Flutter apps with QR scanning and GPS tracking, or deep learning pipelines in Python, I care about shipping practical software that teams can rely on.",
+    "portrait": "./icon.jpg",
+    "portraitAlt": "Portrait of Muhamad Ramadhan Kamal",
+    "portfolioUrl": "https://portfolio-kamal-mu.vercel.app/"
+  },
+  "highlights": [
+    { "value": "120+", "label": "REST API Endpoints" },
+    { "value": "26", "label": "Database Models" },
+    { "value": "20+", "label": "Dashboard Pages" },
+    { "value": "3.59", "label": "CS GPA / 4.00" }
+  ],
+  "projects": [
+    {
+      "title": "IIS – IT Information System",
+      "badge": "Featured",
+      "featured": true,
+      "summary": "A comprehensive full-stack ecosystem (Web Dashboard, Mobile App, REST API) automating IT asset inspections across Alfamidi branches. Built with React, TypeScript, Flutter, Flask, and PostgreSQL featuring 120+ API endpoints, 26 database models, RBAC with JWT, QR scanning, GPS tracking, and Firebase push notifications.",
+      "tech": ["React", "TypeScript", "Flutter", "Flask", "PostgreSQL", "Firebase"],
+      "links": [
+        {
+          "label": "View Case Study",
+          "url": "https://kembangs-profil.my.canva.site/iis-it-information-system",
+          "type": "case-study"
+        }
+      ]
+    },
+    {
+      "title": "LSTM vs BiLSTM vs LSTM-AM for Islamic Stock Prediction",
+      "badge": "Final Project",
+      "featured": false,
+      "summary": "Undergraduate thesis comparing LSTM, BiLSTM, and LSTM with Attention Mechanism architectures for predicting Islamic stock prices. Evaluates forecasting accuracy across sequential deep learning models.",
+      "tech": ["Python", "Deep Learning", "LSTM"],
+      "links": [
+        {
+          "label": "GitHub Repo",
+          "url": "https://github.com/MRamadhanKamal/Forecasting-Syariah-Stock",
+          "type": "github"
+        }
+      ]
+    },
+    {
+      "title": "Indonesian Weather Analysis",
+      "badge": "",
+      "featured": false,
+      "summary": "Real-time data pipeline collecting Indonesian weather data via API, processing with Python and Pandas, and visualizing insights in an interactive Tableau dashboard.",
+      "tech": ["Python", "Pandas", "Tableau", "API"],
+      "links": [
+        {
+          "label": "Read on Medium",
+          "url": "https://medium.com/@muhamadramadhankamal/indonesian-weather-analysis-from-api-to-interactive-visualization-c7cd38b86916",
+          "type": "article"
+        }
+      ]
+    },
+    {
+      "title": "CNN Face Recognition Attendance",
+      "badge": "",
+      "featured": false,
+      "summary": "Full-stack attendance system using ResNet-50/101 CNN models for automatic student face recognition. Built with Laravel and Tailwind, integrated via a FastAPI web service.",
+      "tech": ["Laravel", "FastAPI", "CNN", "ResNet"],
+      "links": [
+        {
+          "label": "Web App Repo",
+          "url": "https://github.com/MRamadhanKamal/cnn-web-application",
+          "type": "github"
+        },
+        {
+          "label": "ML Model Repo",
+          "url": "https://github.com/MRamadhanKamal/cnn-mr-team",
+          "type": "github"
+        }
+      ]
+    },
+    {
+      "title": "QR-Code Student Attendance System",
+      "badge": "",
+      "featured": false,
+      "summary": "Complete QR-Code attendance platform built for SMAN 4 Metro with centralized account, student, and schedule management streamlining daily tracking for 500+ students.",
+      "tech": ["Laravel", "PHP", "MySQL", "QR-Code"],
+      "links": [
+        {
+          "label": "GitHub Repo",
+          "url": "https://github.com/MRamadhanKamal/project-presensi-sma4",
+          "type": "github"
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full Stack Developer",
+      "badge": "Intern",
+      "company": "PT Midi Utama Indonesia Tbk (Alfamidi)",
+      "period": "December 2025 – June 2026",
+      "bullets": [
+        "Developed IIS (IT Information System): a comprehensive ecosystem (Web, Mobile, Backend) to automate IT asset inspections across Alfamidi branches.",
+        "Backend (Flask + PostgreSQL): built 120+ RESTful API endpoints across 26 database models with role-based access control (JWT), Swagger documentation, and transactional data processing.",
+        "Web (React + TypeScript): developed a management dashboard with 20+ pages featuring dynamic PIC-to-Store assignment, real-time inspection monitoring, and server-state caching (React Query).",
+        "Mobile (Flutter + Provider): developed a field app for engineers featuring digital checklists, QR-code asset scanning, photo evidence capture, and GPS location tracking.",
+        "Implemented real-time push notifications using Firebase Cloud Messaging (FCM) across Web and Mobile platforms."
+      ],
+      "tech": ["React", "TypeScript", "Flutter", "Flask", "PostgreSQL", "Firebase"]
+    },
+    {
+      "role": "Web Developer",
+      "badge": "Intern",
+      "company": "SMAN 4 Metro",
+      "period": "December 2023 – February 2024",
+      "bullets": [
+        "Designed and developed a Web-Based Student Attendance System using Laravel.",
+        "Implemented QR-Code scanning technology to streamline attendance for 500+ students.",
+        "Managed administrative databases and digitized 1,000+ library book catalogs.",
+        "Provided technical support and troubleshooting for staff and students."
+      ],
+      "tech": ["Laravel", "PHP", "MySQL", "QR-Code"]
+    },
+    {
+      "role": "Assistant Lecturer",
+      "badge": "",
+      "company": "Lampung University",
+      "period": "February 2023 – June 2024",
+      "bullets": [
+        "Provided technical guidance to 200+ students per semester, ensuring understanding of programming and database materials.",
+        "Authored practical guides and documentation to simplify complex technical concepts."
+      ],
+      "tech": ["Teaching", "Programming", "Database"]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend & Mobile",
+      "items": ["React.js", "TypeScript", "Vite", "Flutter", "Dart", "JavaScript", "HTML5", "CSS3"]
+    },
+    {
+      "category": "Backend & APIs",
+      "items": ["Python", "Flask", "Flask-RESTX", "PHP", "Laravel", "JWT Auth", "RESTful API"]
+    },
+    {
+      "category": "Database & Cloud",
+      "items": ["PostgreSQL", "SQLAlchemy", "MySQL", "Firebase"]
+    },
+    {
+      "category": "Tools & Analytics",
+      "items": ["Git", "Swagger", "DBeaver", "Tableau", "Power BI"]
+    }
+  ],
+  "education": {
+    "institution": "Lampung University",
+    "degree": "Bachelor of Computer Science",
+    "gpa": "GPA 3.59 / 4.0",
+    "period": "August 2021 – July 2025"
+  },
+  "certifications": [
+    { "name": "Data Analyst Bootcamp", "issuer": "Harisenin.com", "year": "2025" },
+    { "name": "SQL (Intermediate)", "issuer": "HackerRank", "year": "2022" },
+    { "name": "Python", "issuer": "HackerRank", "year": "2025" }
+  ],
+  "contact": {
+    "heading": "Let's connect",
+    "text": "Interested in discussing a software engineering role, collaborating on a project, or just saying hello? Reach out through any channel below.",
+    "email": "muhamadramadhankamal@gmail.com",
+    "links": [
+      { "label": "Email", "value": "muhamadramadhankamal@gmail.com", "url": "mailto:muhamadramadhankamal@gmail.com", "icon": "mail" },
+      { "label": "LinkedIn", "value": "in/muhamad-ramadhan-kamal", "url": "https://www.linkedin.com/in/muhamad-ramadhan-kamal", "icon": "linkedin" },
+      { "label": "GitHub", "value": "@MRamadhanKamal", "url": "https://github.com/MRamadhanKamal", "icon": "github" },
+      { "label": "WhatsApp", "value": "+62 813-1180-6686", "url": "https://wa.me/6281311806686", "icon": "whatsapp" },
+      { "label": "Instagram", "value": "@m__rkml", "url": "https://www.instagram.com/m__rkml", "icon": "instagram" }
+    ]
+  },
+  "footer": "© 2026 Muhamad Ramadhan Kamal. All rights reserved."
+}

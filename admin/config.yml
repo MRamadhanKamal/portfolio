@@ -1,0 +1,115 @@
+backend:
+  name: github
+  # Verify this matches your GitHub username/repository name before using /admin
+  repo: MRamadhanKamal/portfolio
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "./assets/uploads"
+
+site_url: https://portfolio-kamal-mu.vercel.app
+
+collections:
+  - name: "portfolio"
+    label: "Portfolio Content"
+    files:
+      - name: "site_data"
+        label: "Main Portfolio Data"
+        file: "data/portfolio.json"
+        format: "json"
+        fields:
+          - name: "profile"
+            label: "Profile"
+            widget: "object"
+            fields:
+              - { name: "name", label: "Full Name", widget: "string" }
+              - { name: "shortName", label: "Display Name", widget: "string" }
+              - { name: "role", label: "Primary Role", widget: "string" }
+              - { name: "availability", label: "Availability Status", widget: "string" }
+              - { name: "location", label: "Location", widget: "string" }
+              - { name: "summary", label: "Hero Summary", widget: "text" }
+              - { name: "about", label: "About Paragraph", widget: "text" }
+              - { name: "portrait", label: "Portrait Path", widget: "string" }
+              - { name: "portraitAlt", label: "Portrait Alt Text", widget: "string" }
+              - { name: "portfolioUrl", label: "Portfolio URL", widget: "string" }
+
+          - name: "highlights"
+            label: "Impact Metrics"
+            widget: "list"
+            fields:
+              - { name: "value", label: "Number / Value", widget: "string" }
+              - { name: "label", label: "Label", widget: "string" }
+
+          - name: "projects"
+            label: "Projects"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { name: "title", label: "Project Title", widget: "string" }
+              - { name: "badge", label: "Badge (optional)", widget: "string", required: false }
+              - { name: "featured", label: "Featured (full width)", widget: "boolean", default: false }
+              - { name: "summary", label: "Summary", widget: "text" }
+              - { name: "tech", label: "Technologies", widget: "list", field: { name: "name", widget: "string" } }
+              - name: "links"
+                label: "Links"
+                widget: "list"
+                fields:
+                  - { name: "label", label: "Button Label", widget: "string" }
+                  - { name: "url", label: "URL", widget: "string" }
+                  - { name: "type", label: "Type", widget: "select", options: ["case-study", "github", "article", "demo"], default: "github" }
+
+          - name: "experience"
+            label: "Work Experience"
+            widget: "list"
+            summary: "{{fields.role}} — {{fields.company}}"
+            fields:
+              - { name: "role", label: "Role Title", widget: "string" }
+              - { name: "badge", label: "Type Badge (e.g. Intern)", widget: "string", required: false }
+              - { name: "company", label: "Company / Organization", widget: "string" }
+              - { name: "period", label: "Date Period", widget: "string" }
+              - { name: "bullets", label: "Key Contributions", widget: "list", field: { name: "item", widget: "text" } }
+              - { name: "tech", label: "Technologies", widget: "list", field: { name: "name", widget: "string" } }
+
+          - name: "skills"
+            label: "Core Skills"
+            widget: "list"
+            summary: "{{fields.category}}"
+            fields:
+              - { name: "category", label: "Category Name", widget: "string" }
+              - { name: "items", label: "Skills", widget: "list", field: { name: "skill", widget: "string" } }
+
+          - name: "education"
+            label: "Education"
+            widget: "object"
+            fields:
+              - { name: "institution", label: "Institution", widget: "string" }
+              - { name: "degree", label: "Degree", widget: "string" }
+              - { name: "gpa", label: "GPA", widget: "string" }
+              - { name: "period", label: "Period", widget: "string" }
+
+          - name: "certifications"
+            label: "Certifications"
+            widget: "list"
+            summary: "{{fields.name}} ({{fields.year}})"
+            fields:
+              - { name: "name", label: "Certification Name", widget: "string" }
+              - { name: "issuer", label: "Issuer", widget: "string" }
+              - { name: "year", label: "Year", widget: "string" }
+
+          - name: "contact"
+            label: "Contact Section"
+            widget: "object"
+            fields:
+              - { name: "heading", label: "Heading", widget: "string" }
+              - { name: "text", label: "Intro Text", widget: "text" }
+              - { name: "email", label: "Primary Email", widget: "string" }
+              - name: "links"
+                label: "Contact Links"
+                widget: "list"
+                fields:
+                  - { name: "label", label: "Label", widget: "string" }
+                  - { name: "value", label: "Display Value", widget: "string" }
+                  - { name: "url", label: "URL", widget: "string" }
+                  - { name: "icon", label: "Icon Key", widget: "select", options: ["mail", "linkedin", "github", "whatsapp", "instagram"] }
+
+          - { name: "footer", label: "Footer Text", widget: "string" }
