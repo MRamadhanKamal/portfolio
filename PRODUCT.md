@@ -41,7 +41,7 @@ Static web portfolio deployed on Vercel (`https://portfolio-kamal-mu.vercel.app/
 ## Evidence on Hand
 
 - Work Experience:
-  - Full Stack Developer Intern — PT Midi Utama Indonesia Tbk (Alfamidi), December 2025 – June 2026
+  - Programmer Intern — PT Midi Utama Indonesia Tbk (Alfamidi), December 2025 – June 2026
   - Web Developer Intern — SMAN 4 Metro, December 2023 – February 2024
   - Assistant Lecturer — Lampung University, February 2023 – June 2024
 - Projects (with verified outbound URLs in incumbent `index.html`):
