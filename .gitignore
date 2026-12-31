@@ -1,0 +1,5 @@
+# Local agent & Impeccable design workflow files
+.impeccable/
+.agent/
+PRODUCT.md
+DESIGN.md
