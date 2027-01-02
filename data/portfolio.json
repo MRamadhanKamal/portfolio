@@ -7,21 +7,21 @@
       "id": "Software Engineer"
     },
     "availability": {
-      "en": "Open to Software Engineering roles",
-      "id": "Terbuka untuk posisi Software Engineering"
+      "en": "Open to full-time roles & freelance web/app projects",
+      "id": "Terbuka untuk posisi full-time & jasa pembuatan web/aplikasi"
     },
     "location": "Tangerang, Indonesia",
     "summary": {
-      "en": "Full-Stack Web, Mobile, and Backend Software Engineer building reliable production systems. Experienced in engineering Alfamidi's enterprise IT asset inspection ecosystem, from 120+ Flask APIs to React dashboards and Flutter field apps.",
-      "id": "Software Engineer Full-Stack Web, Mobile, dan Backend yang membangun sistem produksi andal. Berpengalaman merancang ekosistem inspeksi aset IT Alfamidi, mulai dari 120+ API Flask hingga dashboard React dan aplikasi lapangan Flutter."
+      "en": "IT Back End Development Analyst at Alfamidi maintaining and developing the CMS behind Midi Kriing, alongside building Full-Stack Web, Mobile, and Backend systems such as Alfamidi's IIS asset inspection ecosystem (120+ Flask APIs, React dashboard, and Flutter field app).",
+      "id": "IT Back End Development Analyst di Alfamidi yang mengelola dan mengembangkan CMS untuk aplikasi Midi Kriing, serta berpengalaman membangun sistem Web, Mobile, dan Backend seperti ekosistem inspeksi aset IT IIS Alfamidi (120+ API Flask, dashboard React, dan aplikasi Flutter)."
     },
     "about": {
       "en": "I'm a Computer Science graduate from Lampung University (GPA 3.59/4.00) focused on clean architecture, scalable APIs, and clear user interfaces. Whether building REST APIs with Flask and PostgreSQL, responsive dashboards in React and TypeScript, cross-platform Flutter apps with QR scanning and GPS tracking, or Laravel web platforms, I care about shipping dependable software teams rely on.",
       "id": "Saya lulusan Ilmu Komputer Universitas Lampung (IPK 3.59/4.00) yang berfokus pada arsitektur bersih, API yang terukur, dan antarmuka yang jelas. Mulai dari REST API Flask dan PostgreSQL, dashboard React dan TypeScript, aplikasi lapangan Flutter dengan pemindaian QR dan pelacakan GPS, hingga platform web Laravel, saya mengutamakan perangkat lunak yang tangguh dan mudah dirawat."
     },
     "cvSummary": {
-      "en": "Computer Science graduate (GPA 3.59/4.00) specializing in Full-Stack Web, Mobile, and Backend engineering. Engineered Alfamidi's enterprise IT asset inspection ecosystem comprising 120+ Flask/PostgreSQL REST APIs across 26 models, 20+ React/TypeScript dashboard pages, and a Flutter field app with QR scanning, GPS tracking, and FCM push notifications. Proven delivery of Laravel web systems serving 500+ active users.",
-      "id": "Lulusan Ilmu Komputer (IPK 3.59/4.00) dengan fokus pada rekayasa Full-Stack Web, Mobile, dan Backend. Merancang ekosistem inspeksi aset IT Alfamidi yang mencakup 120+ REST API Flask/PostgreSQL pada 26 model database, 20+ halaman dashboard React/TypeScript, serta aplikasi lapangan Flutter dengan QR scanning, GPS tracking, dan notifikasi FCM. Berpengalaman membangun sistem web Laravel untuk 500+ pengguna aktif."
+      "en": "IT Back End Development Analyst at Alfamidi managing and developing the CMS powering the Midi Kriing application. Computer Science graduate (GPA 3.59/4.00) with Full-Stack Web, Mobile, and Backend experience, including Alfamidi's IIS ecosystem (120+ Flask/PostgreSQL APIs, 26 models, 20+ React/TypeScript pages, Flutter app with QR/GPS/FCM) and Laravel web systems for 500+ users.",
+      "id": "IT Back End Development Analyst di Alfamidi yang memelihara dan mengembangkan CMS untuk aplikasi Midi Kriing. Lulusan Ilmu Komputer (IPK 3.59/4.00) berpengalaman Full-Stack Web, Mobile, dan Backend, termasuk ekosistem IIS Alfamidi (120+ API Flask/PostgreSQL, 26 model, 20+ halaman React/TypeScript, aplikasi Flutter QR/GPS/FCM) dan sistem web Laravel untuk 500+ pengguna."
     },
     "portrait": "/icon.jpg",
     "portraitAlt": {
@@ -444,6 +444,32 @@
       "published": true,
       "includeInCv": true,
       "role": {
+        "en": "IT Back End Development Analyst",
+        "id": "IT Back End Development Analyst"
+      },
+      "badge": {
+        "en": "Full-Time",
+        "id": "Full-Time"
+      },
+      "company": "PT Midi Utama Indonesia Tbk (Alfamidi)",
+      "period": "Aug 2026 – Present",
+      "bullets": {
+        "en": [
+          "Maintain and develop the existing Content Management System (CMS) that manages content and operational configuration for the Midi Kriing application.",
+          "Implement backend enhancements and feature updates to support ongoing Midi Kriing business operations."
+        ],
+        "id": [
+          "Memelihara dan mengembangkan Content Management System (CMS) yang sudah ada untuk mengelola konten serta konfigurasi aplikasi Midi Kriing.",
+          "Mengembangkan peningkatan backend dan pembaruan fitur guna mendukung operasional aplikasi Midi Kriing."
+        ]
+      },
+      "tech": ["Backend", "CMS", "REST API", "Database"]
+    },
+    {
+      "order": 2,
+      "published": true,
+      "includeInCv": true,
+      "role": {
         "en": "Programmer",
         "id": "Programmer"
       },
@@ -472,7 +498,7 @@
       "tech": ["React", "TypeScript", "Flutter", "Flask", "PostgreSQL", "Firebase"]
     },
     {
-      "order": 2,
+      "order": 3,
       "published": true,
       "includeInCv": true,
       "role": {
@@ -502,7 +528,7 @@
       "tech": ["Laravel", "PHP", "MySQL", "QR-Code"]
     },
     {
-      "order": 3,
+      "order": 4,
       "published": true,
       "includeInCv": true,
       "role": {
@@ -602,14 +628,72 @@
       "includeInCv": false
     }
   ],
+  "services": [
+    {
+      "id": "web-development",
+      "order": 1,
+      "published": true,
+      "title": {
+        "en": "Web Applications & Websites",
+        "id": "Pembuatan Website & Aplikasi Web"
+      },
+      "description": {
+        "en": "Company profiles, landing pages, admin dashboards, and full-stack web systems tailored to your workflow and deployed ready for production.",
+        "id": "Website perusahaan, landing page, dashboard admin, dan sistem web full-stack yang disesuaikan dengan alur kerja Anda dan siap pakai di produksi."
+      },
+      "deliverables": ["React", "TypeScript", "Laravel", "MySQL", "PostgreSQL"]
+    },
+    {
+      "id": "mobile-apps",
+      "order": 2,
+      "published": true,
+      "title": {
+        "en": "Mobile Applications (Android & iOS)",
+        "id": "Pembuatan Aplikasi Mobile (Android & iOS)"
+      },
+      "description": {
+        "en": "Cross-platform mobile apps for field operations, attendance, ordering, or internal tools with QR scanning, GPS tracking, and push notifications.",
+        "id": "Aplikasi mobile lintas platform untuk operasional lapangan, presensi, pemesanan, atau alat internal dengan scan QR, GPS, dan notifikasi push."
+      },
+      "deliverables": ["Flutter", "Dart", "Provider", "Firebase (FCM)"]
+    },
+    {
+      "id": "backend-apis",
+      "order": 3,
+      "published": true,
+      "title": {
+        "en": "Backend, REST API & Database",
+        "id": "Backend, REST API & Database"
+      },
+      "description": {
+        "en": "Secure, documented REST APIs with JWT authentication, role-based access control, and normalized relational databases ready for web and mobile clients.",
+        "id": "REST API aman dan terdokumentasi dengan autentikasi JWT, kontrol akses berbasis peran (RBAC), serta database relasional rapi untuk web maupun mobile."
+      },
+      "deliverables": ["Flask", "FastAPI", "Laravel", "PostgreSQL", "Swagger"]
+    },
+    {
+      "id": "maintenance-optimization",
+      "order": 4,
+      "published": true,
+      "title": {
+        "en": "Bug Fixing, Features & Deployment",
+        "id": "Perbaikan Bug, Tambah Fitur & Deployment"
+      },
+      "description": {
+        "en": "Extend existing web or mobile apps, resolve bugs, clean up databases, and handle reliable hosting setup and domain deployment.",
+        "id": "Pengembangan fitur baru pada aplikasi yang sudah berjalan, perbaikan bug, perapian database, hingga setup hosting, domain, dan deployment."
+      },
+      "deliverables": ["Git", "GitHub", "DBeaver", "Vercel"]
+    }
+  ],
   "contact": {
     "heading": {
       "en": "Let's connect",
       "id": "Mari terhubung"
     },
     "text": {
-      "en": "Interested in discussing a Full-Stack, Mobile, or Backend role, collaborating on a project, or saying hello? Reach out directly or download an ATS-ready PDF CV.",
-      "id": "Tertarik mendiskusikan posisi Full-Stack, Mobile, atau Backend, berkolaborasi pada proyek, atau sekadar menyapa? Hubungi saya langsung atau unduh CV PDF standar ATS."
+      "en": "Looking to hire a Software Engineer or build a custom website, mobile app, or backend system? Send your brief or reach out directly.",
+      "id": "Mencari Software Engineer atau ingin membuat website, aplikasi mobile, maupun sistem backend kustom? Kirim detail kebutuhan Anda atau hubungi langsung."
     },
     "email": "muhamadramadhankamal@gmail.com",
     "links": [

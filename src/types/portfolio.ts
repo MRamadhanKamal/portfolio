@@ -118,6 +118,15 @@ export interface ContactData {
   links: ContactLink[];
 }
 
+export interface ServiceItem {
+  id: string;
+  order: number;
+  published: boolean;
+  title: LocalizedString;
+  description: LocalizedString;
+  deliverables: string[];
+}
+
 export interface PortfolioData {
   profile: ProfileData;
   highlights: HighlightItem[];
@@ -126,6 +135,7 @@ export interface PortfolioData {
   skills: SkillGroup[];
   education: EducationData;
   certifications: CertificationItem[];
+  services?: ServiceItem[];
   contact: ContactData;
   footer: LocalizedString;
 }

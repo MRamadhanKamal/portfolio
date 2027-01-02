@@ -1134,6 +1134,65 @@ button:hover .icon-nudge-diag {
 }
 
 /* ==========================================================================
+   Services Section
+   ========================================================================== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 48px;
+}
+
+.service-item {
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  min-width: 0;
+}
+
+.service-item h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ink);
+  overflow-wrap: break-word;
+}
+
+.service-item p {
+  margin-top: 8px;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+  max-width: 56ch;
+  text-wrap: pretty;
+}
+
+.services-cta {
+  margin-top: 40px;
+  padding: 24px 28px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+}
+
+.services-cta p {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--ink);
+  max-width: 48ch;
+  text-wrap: pretty;
+}
+
+.services-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 10px 12px;
+}
+
+/* ==========================================================================
    Contact Section
    ========================================================================== */
 .contact-wrap {
@@ -1753,6 +1812,14 @@ button:hover .icon-nudge-diag {
 }
 
 @media (max-width: 900px) {
+  .primary-nav {
+    gap: 16px;
+  }
+
+  .primary-nav a {
+    font-size: 0.88rem;
+  }
+
   .hero-grid {
     grid-template-columns: minmax(0, 1.35fr) minmax(190px, 220px);
     gap: 36px;
@@ -1921,8 +1988,13 @@ button:hover .icon-nudge-diag {
 
   .projects-grid,
   .skills-grid,
+  .services-grid,
   .case-gallery {
     grid-template-columns: 1fr;
+  }
+
+  .services-cta {
+    padding: 20px;
   }
 
   .project-card,
@@ -2096,6 +2168,7 @@ button:hover .icon-nudge-diag {
   .hero-actions,
   .filter-tabs,
   .back-to-top,
+  .services-cta,
   .contact-actions,
   .case-toc,
   .case-next,

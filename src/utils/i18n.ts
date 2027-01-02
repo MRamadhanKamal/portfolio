@@ -25,7 +25,9 @@ const ID_MONTH_MAP: Record<string, string> = {
 
 export function formatPeriod(period: string, lang: Lang): string {
   if (lang !== 'id' || !period) return period;
-  return period.replace(/\b(Dec|Aug|May|Oct)\b/g, (match) => ID_MONTH_MAP[match] ?? match);
+  return period
+    .replace(/\b(Dec|Aug|May|Oct)\b/g, (match) => ID_MONTH_MAP[match] ?? match)
+    .replace(/\bPresent\b/g, 'Saat ini');
 }
 
 export const disciplineLabels: Record<Discipline | 'all', Record<Lang, string>> = {
@@ -42,6 +44,7 @@ export const uiCopy = {
     navExperience: 'Experience',
     navSkills: 'Skills',
     navEducation: 'Education',
+    navServices: 'Services',
     navContact: 'Contact',
     viewProjects: 'View Projects',
     heroRoleLine: 'Software Engineer | Full-Stack, Mobile & Backend',
@@ -78,6 +81,13 @@ export const uiCopy = {
     loadingPage: 'Loading case study…',
     education: 'Education',
     certifications: 'Certifications',
+    servicesTitle: 'Services',
+    servicesDesc:
+      'Available for freelance and custom development, from company websites to full-stack web, mobile, and backend systems.',
+    servicesCtaText: 'Have a website or app project in mind? Share your goals and timeline directly.',
+    discussWhatsapp: 'Discuss via WhatsApp',
+    sendProjectBrief: 'Send Project Brief',
+    whatsappPrefill: 'Hi Ramadhan, I would like to discuss a website or application project.',
     gpaPrefix: 'GPA',
     sendEmail: 'Send an Email',
     copyEmail: 'Copy Email',
@@ -123,6 +133,7 @@ export const uiCopy = {
     navExperience: 'Pengalaman',
     navSkills: 'Keahlian',
     navEducation: 'Pendidikan',
+    navServices: 'Layanan',
     navContact: 'Kontak',
     viewProjects: 'Lihat Proyek',
     heroRoleLine: 'Software Engineer | Full-Stack, Mobile & Backend',
@@ -159,6 +170,15 @@ export const uiCopy = {
     loadingPage: 'Memuat studi kasus…',
     education: 'Pendidikan',
     certifications: 'Sertifikasi',
+    servicesTitle: 'Layanan',
+    servicesDesc:
+      'Menerima proyek freelance dan pengembangan kustom, mulai dari website perusahaan hingga sistem web, aplikasi mobile, dan backend.',
+    servicesCtaText:
+      'Punya rencana pembuatan website atau aplikasi? Diskusikan kebutuhan dan jadwal proyek Anda langsung.',
+    discussWhatsapp: 'Diskusi via WhatsApp',
+    sendProjectBrief: 'Kirim Detail Proyek',
+    whatsappPrefill:
+      'Halo Ramadhan, saya ingin berdiskusi mengenai proyek pembuatan website atau aplikasi.',
     gpaPrefix: 'IPK',
     sendEmail: 'Kirim Email',
     copyEmail: 'Salin Email',

@@ -103,7 +103,7 @@ export function Header({ shortName }: HeaderProps) {
       setActiveSection('projects');
       return;
     }
-    const ids = ['home', 'projects', 'experience', 'skills', 'education', 'contact'];
+    const ids = ['home', 'projects', 'experience', 'skills', 'education', 'services', 'contact'];
     const elements = ids
       .map((id) => document.getElementById(id))
       .filter((el): el is HTMLElement => el !== null);
@@ -140,6 +140,7 @@ export function Header({ shortName }: HeaderProps) {
     { id: 'experience', label: copy.navExperience },
     { id: 'skills', label: copy.navSkills },
     { id: 'education', label: copy.navEducation },
+    { id: 'services', label: copy.navServices },
     { id: 'contact', label: copy.navContact, isCta: true },
   ];
 

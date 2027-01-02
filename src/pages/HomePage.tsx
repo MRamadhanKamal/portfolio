@@ -192,11 +192,23 @@ export function HomePage({ data }: HomePageProps) {
     [data.certifications]
   );
 
+  const services = useMemo(
+    () =>
+      [...(data.services ?? [])]
+        .filter((item) => item.published)
+        .sort((a, b) => a.order - b.order),
+    [data.services]
+  );
+
   const highlights = data.highlights ?? [];
   const contactLinks = data.contact.links ?? [];
 
   const githubLink = contactLinks.find((l) => l.icon === 'github');
   const linkedinLink = contactLinks.find((l) => l.icon === 'linkedin');
+  const whatsappLink = contactLinks.find((l) => l.icon === 'whatsapp');
+  const whatsappProjectUrl = whatsappLink
+    ? `${whatsappLink.url}?text=${encodeURIComponent(copy.whatsappPrefill)}`
+    : undefined;
 
   const handleCopyEmail = async () => {
     const text = data.contact.email;
@@ -556,8 +568,42 @@ export function HomePage({ data }: HomePageProps) {
         </div>
       </section>
 
+      {/* SERVICES */}
+      {services.length > 0 ? (
+        <section id="services" className="section">
+          <div className="container">
+            <SectionHeader title={copy.servicesTitle} description={copy.servicesDesc} />
+
+            <div className="services-grid">
+              {services.map((service) => (
+                <article className="service-item" key={service.id}>
+                  <h3>{pickText(service.title, lang)}</h3>
+                  <p>{pickText(service.description, lang)}</p>
+                  <TechList items={service.deliverables ?? []} />
+                </article>
+              ))}
+            </div>
+
+            <div className="services-cta">
+              <p>{copy.servicesCtaText}</p>
+              <div className="services-cta-actions">
+                {whatsappProjectUrl ? (
+                  <ExternalLink className="btn btn-primary" href={whatsappProjectUrl} iconSize={16}>
+                    {copy.discussWhatsapp}
+                  </ExternalLink>
+                ) : null}
+                <a className="btn btn-secondary" href={`mailto:${data.contact.email}`}>
+                  <Mail size={16} strokeWidth={1.9} aria-hidden="true" />
+                  {copy.sendProjectBrief}
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       {/* CONTACT */}
-      <section id="contact" className="section">
+      <section id="contact" className="section section-alt">
         <div className="container contact-wrap">
           <div className="contact-intro">
             <h2>{pickText(data.contact.heading, lang)}</h2>
