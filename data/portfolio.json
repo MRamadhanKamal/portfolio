@@ -12,8 +12,8 @@
     },
     "location": "Tangerang, Indonesia",
     "summary": {
-      "en": "Full-Stack Web, Mobile, and Backend Software Engineer building reliable production systems. Experienced in engineering Alfamidi's enterprise IT asset inspection ecosystem — from 120+ Flask APIs to React dashboards and Flutter field apps.",
-      "id": "Software Engineer Full-Stack Web, Mobile, dan Backend yang membangun sistem produksi andal. Berpengalaman merancang ekosistem inspeksi aset IT Alfamidi — dari 120+ API Flask hingga dashboard React dan aplikasi lapangan Flutter."
+      "en": "Full-Stack Web, Mobile, and Backend Software Engineer building reliable production systems. Experienced in engineering Alfamidi's enterprise IT asset inspection ecosystem, from 120+ Flask APIs to React dashboards and Flutter field apps.",
+      "id": "Software Engineer Full-Stack Web, Mobile, dan Backend yang membangun sistem produksi andal. Berpengalaman merancang ekosistem inspeksi aset IT Alfamidi, mulai dari 120+ API Flask hingga dashboard React dan aplikasi lapangan Flutter."
     },
     "about": {
       "en": "I'm a Computer Science graduate from Lampung University (GPA 3.59/4.00) focused on clean architecture, scalable APIs, and clear user interfaces. Whether building REST APIs with Flask and PostgreSQL, responsive dashboards in React and TypeScript, cross-platform Flutter apps with QR scanning and GPS tracking, or Laravel web platforms, I care about shipping dependable software teams rely on.",

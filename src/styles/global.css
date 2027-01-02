@@ -133,7 +133,7 @@ button {
 }
 
 .brand {
-  font-size: 1.05rem;
+  font-size: 1.1rem;
   font-weight: 800;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -382,7 +382,7 @@ button:hover .icon-nudge-diag {
   align-items: center;
   gap: 5px;
   min-height: 32px;
-  font-size: 0.93rem;
+  font-size: 0.94rem;
   font-weight: 600;
   color: var(--ink-secondary);
   text-decoration: none;
@@ -619,7 +619,7 @@ button:hover .icon-nudge-diag {
   align-items: center;
   justify-content: center;
   color: var(--ink-muted);
-  font-size: 0.95rem;
+  font-size: 0.94rem;
 }
 
 .section-alt {
@@ -657,7 +657,7 @@ button:hover .icon-nudge-diag {
 
 .section-desc {
   margin-top: 12px;
-  font-size: 1.02rem;
+  font-size: 1rem;
   line-height: 1.65;
   color: var(--ink-secondary);
 }
@@ -848,7 +848,7 @@ button:hover .icon-nudge-diag {
 }
 
 .project-body p {
-  font-size: 0.98rem;
+  font-size: 1rem;
   line-height: 1.65;
   color: var(--ink-secondary);
   max-width: 64ch;
@@ -915,7 +915,7 @@ button:hover .icon-nudge-diag {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   font-weight: 600;
   color: var(--accent);
   text-decoration: none;
@@ -953,7 +953,7 @@ button:hover .icon-nudge-diag {
   margin-top: 8px;
   margin-bottom: 18px;
   color: var(--ink-secondary);
-  font-size: 0.96rem;
+  font-size: 1rem;
 }
 
 /* ==========================================================================
@@ -1000,7 +1000,7 @@ button:hover .icon-nudge-diag {
 
 .exp-company {
   margin-top: 4px;
-  font-size: 0.98rem;
+  font-size: 1rem;
   font-weight: 600;
   color: var(--accent-ink);
 }
@@ -1013,7 +1013,7 @@ button:hover .icon-nudge-diag {
   flex-direction: column;
   gap: 8px;
   color: var(--ink-secondary);
-  font-size: 0.96rem;
+  font-size: 1rem;
   line-height: 1.62;
   max-width: 72ch;
   text-wrap: pretty;
@@ -1034,7 +1034,7 @@ button:hover .icon-nudge-diag {
 }
 
 .skill-group h3 {
-  font-size: 1.05rem;
+  font-size: 1.1rem;
   font-weight: 700;
   color: var(--ink);
   margin-bottom: 14px;
@@ -1094,7 +1094,7 @@ button:hover .icon-nudge-diag {
 .edu-gpa {
   margin-top: 8px;
   font-family: var(--font-mono);
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   font-weight: 500;
   font-variant-numeric: tabular-nums;
   color: var(--accent-ink);
@@ -1115,13 +1115,13 @@ button:hover .icon-nudge-diag {
 }
 
 .cert-row h3 {
-  font-size: 1.02rem;
+  font-size: 1rem;
   font-weight: 700;
   color: var(--ink);
 }
 
 .cert-row p {
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   color: var(--ink-secondary);
 }
 
@@ -1146,7 +1146,7 @@ button:hover .icon-nudge-diag {
 .contact-intro p {
   margin-top: 12px;
   margin-bottom: 24px;
-  font-size: 1.02rem;
+  font-size: 1rem;
   line-height: 1.65;
   color: var(--ink-secondary);
   max-width: 48ch;
@@ -1182,7 +1182,7 @@ button:hover .icon-nudge-diag {
 }
 
 .contact-label {
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   font-weight: 600;
   color: var(--ink);
   flex-shrink: 0;
@@ -1220,7 +1220,7 @@ button:hover .icon-nudge-diag {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   font-weight: 600;
   color: var(--ink-secondary);
   text-decoration: none;
@@ -1255,7 +1255,7 @@ button:hover .icon-nudge-diag {
 
 .case-lead {
   margin-top: 18px;
-  font-size: 1.08rem;
+  font-size: 1.1rem;
   line-height: 1.65;
   color: var(--ink-secondary);
   max-width: 68ch;
@@ -1282,7 +1282,7 @@ button:hover .icon-nudge-diag {
 }
 
 .case-fact dd {
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   font-weight: 600;
   color: var(--ink);
   font-variant-numeric: tabular-nums;
@@ -1323,7 +1323,7 @@ button:hover .icon-nudge-diag {
 }
 
 .case-section p {
-  font-size: 1.02rem;
+  font-size: 1rem;
   line-height: 1.72;
   color: var(--ink-secondary);
   max-width: 62ch;
@@ -1523,7 +1523,7 @@ button:hover .icon-nudge-diag {
   display: flex;
   align-items: center;
   min-height: 36px;
-  font-size: 0.92rem;
+  font-size: 0.94rem;
   color: var(--ink-secondary);
   text-decoration: none;
 }
@@ -1910,10 +1910,6 @@ button:hover .icon-nudge-diag {
     gap: 6px 14px;
   }
 
-  .hero-meta-links .meta-sep {
-    display: none;
-  }
-
   .highlights-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
@@ -1979,10 +1975,6 @@ button:hover .icon-nudge-diag {
     gap: 12px 16px;
     padding: 16px 0;
     margin-top: 20px;
-  }
-
-  .case-fact:nth-child(3) {
-    grid-column: 1 / -1;
   }
 
   .lightbox-backdrop {

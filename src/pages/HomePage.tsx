@@ -112,7 +112,7 @@ export function HomePage({ data }: HomePageProps) {
   }, [filter, lang]);
 
   useEffect(() => {
-    document.title = `${data.profile.shortName} — ${pickText(data.profile.role, lang)}`;
+    document.title = `${data.profile.shortName} | ${pickText(data.profile.role, lang)}`;
   }, [data.profile.shortName, data.profile.role, lang]);
 
   const publishedProjects = useMemo(
@@ -245,9 +245,6 @@ export function HomePage({ data }: HomePageProps) {
                 <ArrowDown size={16} strokeWidth={2} className="icon-nudge-down" aria-hidden="true" />
               </a>
               <DownloadCvButton data={data} variant="secondary" />
-              <a className="btn-ghost" href="#contact">
-                {copy.contactMe}
-              </a>
             </div>
 
             <div className="hero-meta-links">
@@ -472,7 +469,7 @@ export function HomePage({ data }: HomePageProps) {
       {experiences.length > 0 ? (
         <section id="experience" className="section section-alt">
           <div className="container">
-            <SectionHeader title={copy.workExperience} description={copy.experienceDesc} />
+            <SectionHeader title={copy.workExperience} />
 
             <div className="experience-list">
               {experiences.map((exp, idx) => {
@@ -505,7 +502,7 @@ export function HomePage({ data }: HomePageProps) {
       {skills.length > 0 ? (
         <section id="skills" className="section">
           <div className="container">
-            <SectionHeader title={copy.coreSkills} description={copy.skillsDesc} />
+            <SectionHeader title={copy.coreSkills} />
 
             <div className="skills-grid">
               {skills.map((group, idx) => (

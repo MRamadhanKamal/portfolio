@@ -68,9 +68,9 @@ export function CaseStudyPage({ data }: CaseStudyPageProps) {
 
   useEffect(() => {
     if (project) {
-      document.title = `${pickText(project.title, lang)} — ${data.profile.shortName}`;
+      document.title = `${pickText(project.title, lang)} | ${data.profile.shortName}`;
     } else {
-      document.title = `${copy.notFoundTitle} — ${data.profile.shortName}`;
+      document.title = `${copy.notFoundTitle} | ${data.profile.shortName}`;
     }
   }, [project, lang, data.profile.shortName, copy.notFoundTitle]);
 

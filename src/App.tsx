@@ -46,7 +46,7 @@ function NotFoundPage() {
   const copy = uiCopy[lang];
 
   useEffect(() => {
-    document.title = `${copy.pageNotFoundTitle} — ${portfolioData.profile.shortName}`;
+    document.title = `${copy.pageNotFoundTitle} | ${portfolioData.profile.shortName}`;
   }, [copy.pageNotFoundTitle]);
 
   return (

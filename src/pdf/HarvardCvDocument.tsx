@@ -185,13 +185,13 @@ export function HarvardCvDocument({ data, lang }: { data: PortfolioData; lang: L
 
   return (
     <Document
-      title={`${profile.name} — CV (${lang.toUpperCase()})`}
+      title={`${profile.name} - CV (${lang.toUpperCase()})`}
       author={profile.name}
-      subject={`Software Engineer CV — ${profile.name}`}
+      subject={`Software Engineer CV - ${profile.name}`}
       keywords="Software Engineer, Full-Stack, Mobile, Backend, React, TypeScript, Flutter, Flask, PostgreSQL, Laravel, FastAPI"
     >
       <Page size="A4" style={styles.page}>
-        {/* Header — 2 symmetric lines, zero trailing pipes */}
+        {/* Header: 2 symmetric lines, zero trailing pipes */}
         <View style={styles.header}>
           <Text style={styles.name}>{profile.name.toUpperCase()}</Text>
           <View style={styles.contactLine}>
@@ -246,7 +246,7 @@ export function HarvardCvDocument({ data, lang }: { data: PortfolioData; lang: L
             <Text style={styles.entryDate}>{formatPeriod(education.period, lang)}</Text>
           </View>
           <Text style={styles.entryCompany}>
-            {pickText(education.degree, lang)} — {headings.gpa} {education.gpa}
+            {pickText(education.degree, lang)} | {headings.gpa} {education.gpa}
           </Text>
         </View>
 
@@ -282,7 +282,7 @@ export function HarvardCvDocument({ data, lang }: { data: PortfolioData; lang: L
           </View>
         ) : null}
 
-        {/* Selected Projects — compact 1-line inline links */}
+        {/* Selected Projects: compact 1-line inline links */}
         {projects.length > 0 ? (
           <View style={styles.section}>
             <Text style={styles.sectionTitle}>{headings.projects}</Text>
@@ -346,7 +346,7 @@ export function HarvardCvDocument({ data, lang }: { data: PortfolioData; lang: L
             {certs.map((cert, idx) => (
               <View key={idx} style={styles.certRow}>
                 <Text>
-                  <Text style={styles.entryTitle}>{cert.name}</Text> — {cert.issuer}
+                  <Text style={styles.entryTitle}>{cert.name}</Text> ({cert.issuer})
                 </Text>
                 <Text style={styles.entryDate}>{cert.year}</Text>
               </View>
