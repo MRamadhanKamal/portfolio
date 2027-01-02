@@ -356,8 +356,8 @@
           "id": "Pipeline eksperimen Python untuk membandingkan model LSTM, BiLSTM, dan LSTM-AM."
         },
         "decisions": {
-          "en": ["Kept as a draft in /admin to keep public portfolio focused on Software Engineering."],
-          "id": ["Disimpan sebagai draf di /admin agar portfolio publik tetap fokus pada Software Engineering."]
+          "en": ["Kept as a draft in data/portfolio.json to keep public portfolio focused on Software Engineering."],
+          "id": ["Disimpan sebagai draf di data/portfolio.json agar portfolio publik tetap fokus pada Software Engineering."]
         },
         "outcomes": {
           "en": ["Completed undergraduate thesis."],
@@ -416,8 +416,8 @@
           "id": "Pengumpul data API Python menuju transformasi Pandas dan dashboard Tableau."
         },
         "decisions": {
-          "en": ["Kept as a draft in /admin to keep public portfolio focused on Software Engineering."],
-          "id": ["Disimpan sebagai draf di /admin agar portfolio publik tetap fokus pada Software Engineering."]
+          "en": ["Kept as a draft in data/portfolio.json to keep public portfolio focused on Software Engineering."],
+          "id": ["Disimpan sebagai draf di data/portfolio.json agar portfolio publik tetap fokus pada Software Engineering."]
         },
         "outcomes": {
           "en": ["Published technical write-up on Medium."],

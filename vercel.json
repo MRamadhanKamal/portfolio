@@ -21,15 +21,7 @@
   ],
   "rewrites": [
     {
-      "source": "/admin",
-      "destination": "/admin/index.html"
-    },
-    {
-      "source": "/admin/",
-      "destination": "/admin/index.html"
-    },
-    {
-      "source": "/((?!admin/|assets/|icon\\.jpg|.*\\..*).*)",
+      "source": "/((?!assets/|icon\\.jpg|.*\\..*).*)",
       "destination": "/index.html"
     }
   ]
