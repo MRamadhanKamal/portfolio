@@ -1,5 +1,6 @@
-# Local agent & Impeccable design workflow files
-.impeccable/
-.agent/
-PRODUCT.md
-DESIGN.md
+node_modules/
+dist/
+.vite/
+.env*.local
+.DS_Store
+Thumbs.db

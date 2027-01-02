@@ -2,178 +2,651 @@
   "profile": {
     "name": "Muhamad Ramadhan Kamal",
     "shortName": "Ramadhan Kamal",
-    "role": "Software Engineer",
-    "availability": "Open to Software Engineering roles",
-    "location": "Lampung, Indonesia",
-    "summary": "Computer Science graduate building full-stack web, mobile, backend, and data systems. Proven experience engineering Alfamidi's enterprise IT asset inspection ecosystem — from 120+ Flask APIs to React dashboards and Flutter field apps.",
-    "about": "I'm a Computer Science graduate from Lampung University (GPA 3.59/4.0), focused on clean architecture, scalable backends, and clear user interfaces. Whether building REST APIs with Flask and PostgreSQL, responsive dashboards in React and TypeScript, cross-platform Flutter apps with QR scanning and GPS tracking, or deep learning pipelines in Python, I care about shipping practical software that teams can rely on.",
-    "portrait": "./icon.jpg",
-    "portraitAlt": "Portrait of Muhamad Ramadhan Kamal",
-    "portfolioUrl": "https://portfolio-kamal-mu.vercel.app/"
+    "role": {
+      "en": "Software Engineer",
+      "id": "Software Engineer"
+    },
+    "availability": {
+      "en": "Open to Software Engineering roles",
+      "id": "Terbuka untuk posisi Software Engineering"
+    },
+    "location": "Tangerang, Indonesia",
+    "summary": {
+      "en": "Full-Stack Web, Mobile, and Backend Software Engineer building reliable production systems. Experienced in engineering Alfamidi's enterprise IT asset inspection ecosystem — from 120+ Flask APIs to React dashboards and Flutter field apps.",
+      "id": "Software Engineer Full-Stack Web, Mobile, dan Backend yang membangun sistem produksi andal. Berpengalaman merancang ekosistem inspeksi aset IT Alfamidi — dari 120+ API Flask hingga dashboard React dan aplikasi lapangan Flutter."
+    },
+    "about": {
+      "en": "I'm a Computer Science graduate from Lampung University (GPA 3.59/4.00) focused on clean architecture, scalable APIs, and clear user interfaces. Whether building REST APIs with Flask and PostgreSQL, responsive dashboards in React and TypeScript, cross-platform Flutter apps with QR scanning and GPS tracking, or Laravel web platforms, I care about shipping dependable software teams rely on.",
+      "id": "Saya lulusan Ilmu Komputer Universitas Lampung (IPK 3.59/4.00) yang berfokus pada arsitektur bersih, API yang terukur, dan antarmuka yang jelas. Mulai dari REST API Flask dan PostgreSQL, dashboard React dan TypeScript, aplikasi lapangan Flutter dengan pemindaian QR dan pelacakan GPS, hingga platform web Laravel, saya mengutamakan perangkat lunak yang tangguh dan mudah dirawat."
+    },
+    "cvSummary": {
+      "en": "Computer Science graduate (GPA 3.59/4.00) specializing in Full-Stack Web, Mobile, and Backend engineering. Engineered Alfamidi's enterprise IT asset inspection ecosystem comprising 120+ Flask/PostgreSQL REST APIs across 26 models, 20+ React/TypeScript dashboard pages, and a Flutter field app with QR scanning, GPS tracking, and FCM push notifications. Proven delivery of Laravel web systems serving 500+ active users.",
+      "id": "Lulusan Ilmu Komputer (IPK 3.59/4.00) dengan fokus pada rekayasa Full-Stack Web, Mobile, dan Backend. Merancang ekosistem inspeksi aset IT Alfamidi yang mencakup 120+ REST API Flask/PostgreSQL pada 26 model database, 20+ halaman dashboard React/TypeScript, serta aplikasi lapangan Flutter dengan QR scanning, GPS tracking, dan notifikasi FCM. Berpengalaman membangun sistem web Laravel untuk 500+ pengguna aktif."
+    },
+    "portrait": "/icon.jpg",
+    "portraitAlt": {
+      "en": "Portrait of Muhamad Ramadhan Kamal",
+      "id": "Foto Muhamad Ramadhan Kamal"
+    },
+    "portfolioUrl": "https://portfolio-kamal-mu.vercel.app"
   },
   "highlights": [
-    { "value": "120+", "label": "REST API Endpoints" },
-    { "value": "26", "label": "Database Models" },
-    { "value": "20+", "label": "Dashboard Pages" },
-    { "value": "3.59", "label": "CS GPA / 4.00" }
+    {
+      "value": "120+",
+      "label": {
+        "en": "IIS REST API Endpoints",
+        "id": "Endpoint API IIS"
+      }
+    },
+    {
+      "value": "26",
+      "label": {
+        "en": "IIS Database Models",
+        "id": "Model Database IIS"
+      }
+    },
+    {
+      "value": "20+",
+      "label": {
+        "en": "IIS Dashboard Pages",
+        "id": "Halaman Dashboard IIS"
+      }
+    },
+    {
+      "value": "3.59",
+      "label": {
+        "en": "CS GPA / 4.00",
+        "id": "IPK Ilmu Komputer / 4.00"
+      }
+    }
   ],
   "projects": [
     {
-      "title": "IIS – IT Information System",
-      "badge": "Featured",
+      "slug": "iis-alfamidi",
+      "order": 1,
+      "published": true,
+      "includeInCv": true,
       "featured": true,
-      "summary": "A comprehensive full-stack ecosystem (Web Dashboard, Mobile App, REST API) automating IT asset inspections across Alfamidi branches. Built with React, TypeScript, Flutter, Flask, and PostgreSQL featuring 120+ API endpoints, 26 database models, RBAC with JWT, QR scanning, GPS tracking, and Firebase push notifications.",
+      "disciplines": ["full-stack", "mobile", "backend"],
+      "period": "Dec 2025 – Jun 2026",
+      "organization": "PT Midi Utama Indonesia Tbk (Alfamidi)",
+      "role": {
+        "en": "Programmer Intern (Full-Stack, Mobile & Backend)",
+        "id": "Programmer Intern (Full-Stack, Mobile & Backend)"
+      },
+      "title": {
+        "en": "IIS – IT Information System",
+        "id": "IIS – IT Information System"
+      },
+      "badge": {
+        "en": "Featured",
+        "id": "Unggulan"
+      },
+      "summary": {
+        "en": "Full-stack enterprise ecosystem (Web Dashboard, Mobile App, REST API) automating IT asset inspections across Alfamidi branches. Built with React, TypeScript, Flutter, Flask, and PostgreSQL featuring 120+ API endpoints, 26 database models, RBAC with JWT, QR scanning, GPS tracking, and Firebase push notifications.",
+        "id": "Ekosistem full-stack enterprise (Dashboard Web, Aplikasi Mobile, REST API) untuk mengotomatisasi inspeksi aset IT di cabang Alfamidi. Dibangun dengan React, TypeScript, Flutter, Flask, dan PostgreSQL dengan 120+ endpoint API, 26 model database, RBAC JWT, pemindaian QR, pelacakan GPS, dan notifikasi push Firebase."
+      },
+      "cvBullets": {
+        "en": [
+          "Unified React/TypeScript web dashboard, Flutter field app, and Flask API into a single transactional PostgreSQL schema with Swagger contract parity.",
+          "Enforced JWT role-based access control and cross-platform Firebase Cloud Messaging (FCM) status alerts across branch teams."
+        ],
+        "id": [
+          "Menyatukan dashboard web React/TypeScript, aplikasi lapangan Flutter, dan API Flask pada satu skema PostgreSQL transaksional dengan kontrak Swagger.",
+          "Menerapkan RBAC JWT dan notifikasi status lintas platform menggunakan Firebase Cloud Messaging (FCM) bagi tim cabang."
+        ]
+      },
+      "caseStudy": {
+        "problem": {
+          "en": "Regional IT teams needed a standardized, auditable way to inspect store IT assets across Alfamidi branches. Manual spreadsheets and disconnected chat reports slowed down issue tracking, photo verification, and PIC accountability.",
+          "id": "Tim IT regional membutuhkan sistem terstandar dan mudah diaudit untuk menginspeksi aset IT di seluruh cabang Alfamidi. Pelaporan manual lewat spreadsheet dan chat terpisah memperlambat pelacakan masalah, verifikasi foto, dan akuntabilitas PIC."
+        },
+        "architecture": {
+          "en": "IIS is structured as a three-tier ecosystem sharing one Flask backend and PostgreSQL database (26 relational models). Field engineers operate a Flutter (Provider) mobile client for on-site inspections, branch managers monitor schedules and compliance in a React + TypeScript dashboard, and Firebase Cloud Messaging dispatches cross-platform notifications on status transitions.",
+          "id": "IIS dibangun sebagai ekosistem tiga lapis yang terhubung ke satu backend Flask dan database PostgreSQL (26 model relasional). Teknisi lapangan menggunakan aplikasi mobile Flutter (Provider) saat inspeksi di toko, tim manajemen memantau jadwal serta kepatuhan melalui dashboard React + TypeScript, dan Firebase Cloud Messaging mengirim notifikasi lintas platform pada setiap perubahan status."
+        },
+        "decisions": {
+          "en": [
+            "Enforced role-based access control (JWT) directly at API middleware boundaries to separate field engineers, supervisors, and administrators.",
+            "Documented all 120+ endpoints with OpenAPI/Swagger so web and mobile clients stayed strictly aligned on payloads.",
+            "Adopted transactional database writes for multi-step inspection submissions to keep checklist answers, asset states, and photo metadata consistent.",
+            "Structured the 20+ page React + TypeScript dashboard around modular PIC-to-Store assignment and real-time inspection status views for fast branch oversight."
+          ],
+          "id": [
+            "Menerapkan role-based access control (JWT) di lapisan middleware API untuk memisahkan hak akses teknisi lapangan, supervisor, dan administrator.",
+            "Mendokumentasikan seluruh 120+ endpoint dengan OpenAPI/Swagger agar kontrak data web dan mobile selalu selaras.",
+            "Menggunakan transaksi database untuk pengiriman inspeksi multi-tahap agar jawaban checklist, status aset, dan metadata foto tetap konsisten.",
+            "Menyusun dashboard React + TypeScript 20+ halaman secara modular untuk penugasan PIC-ke-Toko dan pemantauan status inspeksi real-time di tiap cabang."
+          ]
+        },
+        "outcomes": {
+          "en": [
+            "120+ documented REST API endpoints serving both web and mobile clients from a single source of truth.",
+            "26 normalized PostgreSQL models covering branches, assets, inspection templates, schedules, and audit logs.",
+            "20+ React/TypeScript management pages enabling dynamic PIC-to-Store assignment and real-time progress tracking.",
+            "End-to-end field verification combining QR-code scanning, GPS coordinates, timestamped photo evidence, and FCM alerts."
+          ],
+          "id": [
+            "120+ endpoint REST API terdokumentasi yang melayani klien web dan mobile dari satu sumber data.",
+            "26 model PostgreSQL ternormalisasi untuk cabang, aset, template inspeksi, jadwal, dan log audit.",
+            "20+ halaman manajemen React/TypeScript untuk penugasan PIC-ke-Toko dinamis dan pelacakan progres real-time.",
+            "Verifikasi lapangan menyeluruh yang memadukan scan QR, koordinat GPS, bukti foto bertimestamp, dan notifikasi FCM."
+          ]
+        },
+        "screenshots": []
+      },
       "tech": ["React", "TypeScript", "Flutter", "Flask", "PostgreSQL", "Firebase"],
       "links": [
         {
-          "label": "View Case Study",
+          "label": {
+            "en": "Slide Deck (Canva)",
+            "id": "Presentasi (Canva)"
+          },
           "url": "https://kembangs-profil.my.canva.site/iis-it-information-system",
           "type": "case-study"
         }
       ]
     },
     {
-      "title": "LSTM vs BiLSTM vs LSTM-AM for Islamic Stock Prediction",
-      "badge": "Final Project",
+      "slug": "qr-code-student-attendance",
+      "order": 2,
+      "published": true,
+      "includeInCv": true,
       "featured": false,
-      "summary": "Undergraduate thesis comparing LSTM, BiLSTM, and LSTM with Attention Mechanism architectures for predicting Islamic stock prices. Evaluates forecasting accuracy across sequential deep learning models.",
-      "tech": ["Python", "Deep Learning", "LSTM"],
+      "disciplines": ["full-stack", "backend"],
+      "period": "Dec 2023 – Feb 2024",
+      "organization": "SMAN 4 Metro",
+      "role": {
+        "en": "Web Developer Intern",
+        "id": "Web Developer Intern"
+      },
+      "title": {
+        "en": "QR-Code Student Attendance System",
+        "id": "Sistem Presensi Siswa QR-Code"
+      },
+      "badge": {
+        "en": "Production",
+        "id": "Produksi"
+      },
+      "summary": {
+        "en": "Complete QR-Code attendance platform built for SMAN 4 Metro with centralized account, student, and schedule management, streamlining daily check-ins for 500+ students.",
+        "id": "Platform presensi QR-Code lengkap untuk SMAN 4 Metro dengan manajemen akun, data siswa, dan jadwal terpusat yang menyederhanakan presensi harian bagi 500+ siswa."
+      },
+      "cvBullets": {
+        "en": [
+          "Validated QR tokens server-side against class schedule windows to prevent duplicate or out-of-hours check-ins for 500+ students.",
+          "Centralized student, class, and staff accounts inside a maintainable Laravel MVC admin dashboard."
+        ],
+        "id": [
+          "Memvalidasi token QR di sisi server terhadap jadwal kelas untuk mencegah presensi ganda atau di luar jam bagi 500+ siswa.",
+          "Memusatkan manajemen akun siswa, kelas, dan staf dalam dashboard admin Laravel MVC yang mudah dirawat."
+        ]
+      },
+      "caseStudy": {
+        "problem": {
+          "en": "Daily paper-based attendance sheets across classes created repetitive manual recap work for teachers and delayed visibility into student absences.",
+          "id": "Pencatatan presensi kertas di setiap kelas menimbulkan pekerjaan rekap manual berulang bagi guru dan memperlambat pemantauan ketidakhadiran siswa."
+        },
+        "architecture": {
+          "en": "A monolithic Laravel MVC web application backed by MySQL. Student cards encode unique identifiers verified server-side against active class schedules, storing timestamps and attendance status inside relational tables with role-separated admin and operator views.",
+          "id": "Aplikasi web Laravel MVC dengan database MySQL. Kartu siswa memuat kode unik yang diverifikasi di sisi server terhadap jadwal kelas aktif, lalu menyimpan timestamp dan status kehadiran secara relasional dengan pemisahan hak akses admin dan operator."
+        },
+        "decisions": {
+          "en": [
+            "Validated QR tokens against schedule windows on the server to prevent duplicate or out-of-hours scans.",
+            "Kept the admin workflow straightforward on standard desktop browsers so non-technical school staff could operate it without extensive training.",
+            "Structured database migrations and seeders cleanly for maintainable academic-year rollovers."
+          ],
+          "id": [
+            "Memvalidasi token QR terhadap jendela jadwal di sisi server untuk mencegah pemindaian ganda atau di luar jam.",
+            "Menjaga alur admin tetap sederhana di browser standar agar staf sekolah non-teknis dapat mengoperasikannya dengan mudah.",
+            "Menyusun migrasi database dengan rapi agar pergantian tahun ajaran mudah dikelola."
+          ]
+        },
+        "outcomes": {
+          "en": [
+            "Streamlined daily attendance tracking for 500+ students at SMAN 4 Metro.",
+            "Unified student, schedule, and account management inside one reliable administrative web app.",
+            "Paired with digitization of 1,000+ school library catalog entries during the same internship."
+          ],
+          "id": [
+            "Mempercepat pencatatan presensi harian bagi 500+ siswa di SMAN 4 Metro.",
+            "Menyatukan manajemen siswa, jadwal, dan akun dalam satu aplikasi web administrasi yang andal.",
+            "Dilengkapi digitalisasi 1.000+ katalog buku perpustakaan sekolah pada periode magang yang sama."
+          ]
+        },
+        "screenshots": []
+      },
+      "tech": ["Laravel", "PHP", "MySQL", "QR-Code"],
       "links": [
         {
-          "label": "GitHub Repo",
-          "url": "https://github.com/MRamadhanKamal/Forecasting-Syariah-Stock",
+          "label": {
+            "en": "GitHub Repo",
+            "id": "Repo GitHub"
+          },
+          "url": "https://github.com/MRamadhanKamal/project-presensi-sma4",
           "type": "github"
         }
       ]
     },
     {
-      "title": "Indonesian Weather Analysis",
-      "badge": "",
+      "slug": "cnn-face-recognition-attendance",
+      "order": 3,
+      "published": true,
+      "includeInCv": true,
       "featured": false,
-      "summary": "Real-time data pipeline collecting Indonesian weather data via API, processing with Python and Pandas, and visualizing insights in an interactive Tableau dashboard.",
-      "tech": ["Python", "Pandas", "Tableau", "API"],
+      "disciplines": ["full-stack", "backend"],
+      "period": "2024",
+      "organization": "Team Engineering Project",
+      "role": {
+        "en": "Full-Stack & API Integration Developer",
+        "id": "Developer Full-Stack & Integrasi API"
+      },
+      "title": {
+        "en": "CNN Face Recognition Attendance",
+        "id": "Presensi Pengenalan Wajah (Laravel + FastAPI)"
+      },
+      "badge": {
+        "en": "Multi-Service",
+        "id": "Multi-Layanan"
+      },
+      "summary": {
+        "en": "Multi-service attendance web application combining a Laravel + Tailwind portal with a decoupled FastAPI inference microservice for automated student check-ins, keeping web management and backend processing cleanly separated across two repositories.",
+        "id": "Aplikasi web presensi multi-layanan yang menggabungkan portal Laravel + Tailwind dengan microservice FastAPI terpisah untuk verifikasi wajah otomatis, memisahkan manajemen web dan pemrosesan backend secara bersih dalam dua repositori."
+      },
+      "cvBullets": {
+        "en": [
+          "Integrated a Laravel + Tailwind web application with a decoupled FastAPI REST microservice over HTTP for automated attendance verification.",
+          "Separated web CRUD, authentication, and reporting from Python inference endpoints across two maintainable GitHub repositories."
+        ],
+        "id": [
+          "Mengintegrasikan aplikasi web Laravel + Tailwind dengan microservice REST FastAPI terpisah melalui HTTP untuk verifikasi presensi otomatis.",
+          "Memisahkan CRUD web, autentikasi, dan pelaporan dari endpoint Python dalam dua repositori GitHub yang terstruktur."
+        ]
+      },
+      "caseStudy": {
+        "problem": {
+          "en": "Embedding Python computer-vision dependencies directly inside a PHP web host creates fragile deployments and blocks web requests during image processing.",
+          "id": "Menyatukan dependensi computer vision Python langsung di server web PHP membuat deployment rapuh dan menghambat request web saat pemrosesan gambar."
+        },
+        "architecture": {
+          "en": "The system splits responsibilities into two services: a Laravel + Tailwind web application handling users, classes, attendance logs, and reporting, and a standalone FastAPI Python service exposing REST endpoints backed by ResNet-50/101 face recognition models. Both repositories remain independently versioned and linked below.",
+          "id": "Sistem membagi tanggung jawab ke dua layanan: aplikasi web Laravel + Tailwind untuk manajemen pengguna, kelas, log presensi, dan laporan, serta layanan FastAPI Python mandiri yang menyediakan endpoint REST untuk model pengenalan wajah ResNet-50/101. Kedua repositori dikelola terpisah dan ditautkan langsung di bawah."
+        },
+        "decisions": {
+          "en": [
+            "Decoupled PHP application state from Python runtime dependencies via clean HTTP JSON endpoints in FastAPI.",
+            "Kept the user-facing web dashboard responsive and clear in Tailwind CSS while isolating heavy backend matching calls.",
+            "Maintained separate repositories (cnn-web-application and cnn-mr-team) for independent iteration and deployment."
+          ],
+          "id": [
+            "Memisahkan state aplikasi PHP dari dependensi runtime Python melalui endpoint HTTP JSON yang bersih di FastAPI.",
+            "Menjaga dashboard web tetap responsif dan jelas dengan Tailwind CSS sambil mengisolasi proses backend yang berat.",
+            "Mempertahankan dua repositori terpisah (cnn-web-application dan cnn-mr-team) untuk iterasi dan deployment independen."
+          ]
+        },
+        "outcomes": {
+          "en": [
+            "Cleanly orchestrated Laravel web workflows with a FastAPI Python microservice.",
+            "Two independent, directly browsable GitHub repositories covering both the web platform and the API/model layer."
+          ],
+          "id": [
+            "Berhasil mengorkestrasi alur web Laravel dengan microservice Python FastAPI secara bersih.",
+            "Menghasilkan dua repositori GitHub terpisah yang mencakup platform web dan layanan API/model."
+          ]
+        },
+        "screenshots": []
+      },
+      "tech": ["Laravel", "FastAPI", "PHP", "Python", "Tailwind CSS", "REST API"],
       "links": [
         {
-          "label": "Read on Medium",
-          "url": "https://medium.com/@muhamadramadhankamal/indonesian-weather-analysis-from-api-to-interactive-visualization-c7cd38b86916",
-          "type": "article"
-        }
-      ]
-    },
-    {
-      "title": "CNN Face Recognition Attendance",
-      "badge": "",
-      "featured": false,
-      "summary": "Full-stack attendance system using ResNet-50/101 CNN models for automatic student face recognition. Built with Laravel and Tailwind, integrated via a FastAPI web service.",
-      "tech": ["Laravel", "FastAPI", "CNN", "ResNet"],
-      "links": [
-        {
-          "label": "Web App Repo",
+          "label": {
+            "en": "Web App Repo",
+            "id": "Repo Web App"
+          },
           "url": "https://github.com/MRamadhanKamal/cnn-web-application",
           "type": "github"
         },
         {
-          "label": "ML Model Repo",
+          "label": {
+            "en": "FastAPI / Model Repo",
+            "id": "Repo FastAPI / Model"
+          },
           "url": "https://github.com/MRamadhanKamal/cnn-mr-team",
           "type": "github"
         }
       ]
     },
     {
-      "title": "QR-Code Student Attendance System",
-      "badge": "",
+      "slug": "lstm-islamic-stock-prediction",
+      "order": 4,
+      "published": false,
+      "includeInCv": false,
       "featured": false,
-      "summary": "Complete QR-Code attendance platform built for SMAN 4 Metro with centralized account, student, and schedule management streamlining daily tracking for 500+ students.",
-      "tech": ["Laravel", "PHP", "MySQL", "QR-Code"],
+      "disciplines": ["backend"],
+      "period": "2025",
+      "organization": "Lampung University",
+      "role": {
+        "en": "Undergraduate Researcher",
+        "id": "Peneliti Skripsi"
+      },
+      "title": {
+        "en": "LSTM vs BiLSTM vs LSTM-AM for Islamic Stock Prediction",
+        "id": "Perbandingan LSTM, BiLSTM, dan LSTM-AM untuk Prediksi Saham Syariah"
+      },
+      "badge": {
+        "en": "Draft",
+        "id": "Draf"
+      },
+      "summary": {
+        "en": "Undergraduate thesis comparing LSTM, BiLSTM, and LSTM with Attention Mechanism architectures for predicting Islamic stock prices.",
+        "id": "Skripsi yang membandingkan arsitektur LSTM, BiLSTM, dan LSTM dengan Attention Mechanism untuk prediksi harga saham syariah."
+      },
+      "cvBullets": {
+        "en": ["Draft archive item kept hidden from public site and CV."],
+        "id": ["Item arsip draf yang disembunyikan dari publik dan CV."]
+      },
+      "caseStudy": {
+        "problem": {
+          "en": "Archived undergraduate research comparing sequential deep learning architectures.",
+          "id": "Arsip penelitian skripsi perbandingan arsitektur deep learning sekuensial."
+        },
+        "architecture": {
+          "en": "Python experimentation pipeline comparing LSTM, BiLSTM, and LSTM-AM models.",
+          "id": "Pipeline eksperimen Python untuk membandingkan model LSTM, BiLSTM, dan LSTM-AM."
+        },
+        "decisions": {
+          "en": ["Kept as a draft in /admin to keep public portfolio focused on Software Engineering."],
+          "id": ["Disimpan sebagai draf di /admin agar portfolio publik tetap fokus pada Software Engineering."]
+        },
+        "outcomes": {
+          "en": ["Completed undergraduate thesis."],
+          "id": ["Skripsi telah diselesaikan."]
+        },
+        "screenshots": []
+      },
+      "tech": ["Python", "Deep Learning", "LSTM"],
       "links": [
         {
-          "label": "GitHub Repo",
-          "url": "https://github.com/MRamadhanKamal/project-presensi-sma4",
+          "label": {
+            "en": "GitHub Repo",
+            "id": "Repo GitHub"
+          },
+          "url": "https://github.com/MRamadhanKamal/Forecasting-Syariah-Stock",
           "type": "github"
+        }
+      ]
+    },
+    {
+      "slug": "indonesian-weather-analysis",
+      "order": 5,
+      "published": false,
+      "includeInCv": false,
+      "featured": false,
+      "disciplines": ["backend"],
+      "period": "2025",
+      "organization": "Independent Project",
+      "role": {
+        "en": "Developer",
+        "id": "Developer"
+      },
+      "title": {
+        "en": "Indonesian Weather Analysis",
+        "id": "Analisis Cuaca Indonesia"
+      },
+      "badge": {
+        "en": "Draft",
+        "id": "Draf"
+      },
+      "summary": {
+        "en": "Real-time data pipeline collecting Indonesian weather data via API, processing with Python and Pandas, and visualizing insights in Tableau.",
+        "id": "Pipeline data real-time untuk mengumpulkan data cuaca Indonesia melalui API, diproses dengan Python/Pandas, dan divisualisasikan di Tableau."
+      },
+      "cvBullets": {
+        "en": ["Draft archive item kept hidden from public site and CV."],
+        "id": ["Item arsip draf yang disembunyikan dari publik dan CV."]
+      },
+      "caseStudy": {
+        "problem": {
+          "en": "Archived API-to-visualization weather pipeline.",
+          "id": "Arsip pipeline data cuaca dari API ke visualisasi."
+        },
+        "architecture": {
+          "en": "Python API collector feeding Pandas transformations and Tableau dashboard.",
+          "id": "Pengumpul data API Python menuju transformasi Pandas dan dashboard Tableau."
+        },
+        "decisions": {
+          "en": ["Kept as a draft in /admin to keep public portfolio focused on Software Engineering."],
+          "id": ["Disimpan sebagai draf di /admin agar portfolio publik tetap fokus pada Software Engineering."]
+        },
+        "outcomes": {
+          "en": ["Published technical write-up on Medium."],
+          "id": ["Artikel teknis dipublikasikan di Medium."]
+        },
+        "screenshots": []
+      },
+      "tech": ["Python", "Pandas", "Tableau", "API"],
+      "links": [
+        {
+          "label": {
+            "en": "Read on Medium",
+            "id": "Baca di Medium"
+          },
+          "url": "https://medium.com/@muhamadramadhankamal/indonesian-weather-analysis-from-api-to-interactive-visualization-c7cd38b86916",
+          "type": "article"
         }
       ]
     }
   ],
   "experience": [
     {
-      "role": "Programmer",
-      "badge": "Intern",
+      "order": 1,
+      "published": true,
+      "includeInCv": true,
+      "role": {
+        "en": "Programmer",
+        "id": "Programmer"
+      },
+      "badge": {
+        "en": "Intern",
+        "id": "Magang"
+      },
       "company": "PT Midi Utama Indonesia Tbk (Alfamidi)",
-      "period": "December 2025 – June 2026",
-      "bullets": [
-        "Developed IIS (IT Information System): a comprehensive ecosystem (Web, Mobile, Backend) to automate IT asset inspections across Alfamidi branches.",
-        "Backend (Flask + PostgreSQL): built 120+ RESTful API endpoints across 26 database models with role-based access control (JWT), Swagger documentation, and transactional data processing.",
-        "Web (React + TypeScript): developed a management dashboard with 20+ pages featuring dynamic PIC-to-Store assignment, real-time inspection monitoring, and server-state caching (React Query).",
-        "Mobile (Flutter + Provider): developed a field app for engineers featuring digital checklists, QR-code asset scanning, photo evidence capture, and GPS location tracking.",
-        "Implemented real-time push notifications using Firebase Cloud Messaging (FCM) across Web and Mobile platforms."
-      ],
+      "period": "Dec 2025 – Jun 2026",
+      "bullets": {
+        "en": [
+          "Developed IIS (IT Information System): an end-to-end Web, Mobile, and Backend ecosystem automating IT asset inspections across Alfamidi branches.",
+          "Backend (Flask + PostgreSQL): built 120+ RESTful API endpoints across 26 database models with JWT role-based access control, Swagger documentation, and transactional writes.",
+          "Web (React + TypeScript): built a management dashboard with 20+ pages featuring dynamic PIC-to-Store assignment, live inspection monitoring, and structured branch filtering.",
+          "Mobile (Flutter + Provider): developed a field app featuring digital checklists, QR-code asset scanning, photo evidence capture, and GPS location tracking.",
+          "Implemented real-time push notifications using Firebase Cloud Messaging (FCM) across Web and Mobile platforms."
+        ],
+        "id": [
+          "Mengembangkan IIS (IT Information System): ekosistem Web, Mobile, dan Backend untuk mengotomatisasi inspeksi aset IT di cabang Alfamidi.",
+          "Backend (Flask + PostgreSQL): membangun 120+ endpoint RESTful API pada 26 model database dengan RBAC JWT, dokumentasi Swagger, dan pemrosesan transaksional.",
+          "Web (React + TypeScript): membangun dashboard manajemen 20+ halaman dengan penugasan PIC-ke-Toko dinamis, pemantauan real-time, dan penyaringan data cabang terstruktur.",
+          "Mobile (Flutter + Provider): mengembangkan aplikasi lapangan dengan checklist digital, scan QR aset, bukti foto, dan pelacakan lokasi GPS.",
+          "Mengimplementasikan notifikasi push real-time menggunakan Firebase Cloud Messaging (FCM) di platform Web dan Mobile."
+        ]
+      },
       "tech": ["React", "TypeScript", "Flutter", "Flask", "PostgreSQL", "Firebase"]
     },
     {
-      "role": "Web Developer",
-      "badge": "Intern",
+      "order": 2,
+      "published": true,
+      "includeInCv": true,
+      "role": {
+        "en": "Web Developer",
+        "id": "Web Developer"
+      },
+      "badge": {
+        "en": "Intern",
+        "id": "Magang"
+      },
       "company": "SMAN 4 Metro",
-      "period": "December 2023 – February 2024",
-      "bullets": [
-        "Designed and developed a Web-Based Student Attendance System using Laravel.",
-        "Implemented QR-Code scanning technology to streamline attendance for 500+ students.",
-        "Managed administrative databases and digitized 1,000+ library book catalogs.",
-        "Provided technical support and troubleshooting for staff and students."
-      ],
+      "period": "Dec 2023 – Feb 2024",
+      "bullets": {
+        "en": [
+          "Designed and developed a Web-Based Student Attendance System using Laravel and MySQL.",
+          "Implemented QR-Code scanning to streamline daily attendance tracking for 500+ students.",
+          "Managed administrative databases and digitized 1,000+ school library book catalogs.",
+          "Provided technical support and troubleshooting for staff and students."
+        ],
+        "id": [
+          "Merancang dan membangun Sistem Presensi Siswa berbasis web menggunakan Laravel dan MySQL.",
+          "Mengimplementasikan pemindaian QR-Code untuk menyederhanakan presensi harian bagi 500+ siswa.",
+          "Mengelola database administrasi dan mendigitalisasi 1.000+ katalog buku perpustakaan sekolah.",
+          "Memberikan dukungan teknis dan troubleshooting bagi staf dan siswa."
+        ]
+      },
       "tech": ["Laravel", "PHP", "MySQL", "QR-Code"]
     },
     {
-      "role": "Assistant Lecturer",
-      "badge": "",
+      "order": 3,
+      "published": true,
+      "includeInCv": true,
+      "role": {
+        "en": "Assistant Lecturer",
+        "id": "Asisten Dosen"
+      },
+      "badge": {
+        "en": "",
+        "id": ""
+      },
       "company": "Lampung University",
-      "period": "February 2023 – June 2024",
-      "bullets": [
-        "Provided technical guidance to 200+ students per semester, ensuring understanding of programming and database materials.",
-        "Authored practical guides and documentation to simplify complex technical concepts."
-      ],
-      "tech": ["Teaching", "Programming", "Database"]
+      "period": "Feb 2023 – Jun 2024",
+      "bullets": {
+        "en": [
+          "Provided technical guidance to 200+ students per semester across programming and relational database coursework.",
+          "Authored practical lab guides and documentation simplifying complex backend and SQL concepts."
+        ],
+        "id": [
+          "Memberikan bimbingan teknis kepada 200+ mahasiswa per semester pada mata kuliah pemrograman dan basis data relasional.",
+          "Menyusun modul praktikum dan dokumentasi untuk menyederhanakan konsep backend dan SQL yang kompleks."
+        ]
+      },
+      "tech": ["Programming", "SQL", "Database", "Mentoring"]
     }
   ],
   "skills": [
     {
-      "category": "Frontend & Mobile",
-      "items": ["React.js", "TypeScript", "Vite", "Flutter", "Dart", "JavaScript", "HTML5", "CSS3"]
+      "order": 1,
+      "published": true,
+      "includeInCv": true,
+      "category": {
+        "en": "Frontend & Mobile",
+        "id": "Frontend & Mobile"
+      },
+      "items": ["React", "TypeScript", "JavaScript", "Tailwind CSS", "Flutter (Provider)", "Dart"]
     },
     {
-      "category": "Backend & APIs",
-      "items": ["Python", "Flask", "Flask-RESTX", "PHP", "Laravel", "JWT Auth", "RESTful API"]
+      "order": 2,
+      "published": true,
+      "includeInCv": true,
+      "category": {
+        "en": "Backend & APIs",
+        "id": "Backend & API"
+      },
+      "items": ["Python", "Flask", "FastAPI", "PHP", "Laravel", "RESTful API", "JWT (RBAC)"]
     },
     {
-      "category": "Database & Cloud",
-      "items": ["PostgreSQL", "SQLAlchemy", "MySQL", "Firebase"]
+      "order": 3,
+      "published": true,
+      "includeInCv": true,
+      "category": {
+        "en": "Database & Cloud",
+        "id": "Database & Cloud"
+      },
+      "items": ["PostgreSQL", "MySQL", "SQL", "Firebase (FCM)"]
     },
     {
-      "category": "Tools & Analytics",
-      "items": ["Git", "Swagger", "DBeaver", "Tableau", "Power BI"]
+      "order": 4,
+      "published": true,
+      "includeInCv": true,
+      "category": {
+        "en": "Tools & Platforms",
+        "id": "Tools & Platform"
+      },
+      "items": ["Git", "GitHub", "Swagger / OpenAPI", "DBeaver", "Vercel"]
     }
   ],
   "education": {
     "institution": "Lampung University",
-    "degree": "Bachelor of Computer Science",
-    "gpa": "GPA 3.59 / 4.0",
-    "period": "August 2021 – July 2025"
+    "degree": {
+      "en": "Bachelor of Computer Science",
+      "id": "S1 Ilmu Komputer"
+    },
+    "gpa": "3.59 / 4.00",
+    "period": "Aug 2021 – Jul 2025"
   },
   "certifications": [
-    { "name": "Data Analyst Bootcamp", "issuer": "Harisenin.com", "year": "2025" },
-    { "name": "SQL (Intermediate)", "issuer": "HackerRank", "year": "2022" },
-    { "name": "Python", "issuer": "HackerRank", "year": "2025" }
+    {
+      "name": "SQL (Intermediate)",
+      "issuer": "HackerRank",
+      "year": "2022",
+      "published": true,
+      "includeInCv": true
+    },
+    {
+      "name": "Python",
+      "issuer": "HackerRank",
+      "year": "2025",
+      "published": true,
+      "includeInCv": true
+    },
+    {
+      "name": "Data Analyst Bootcamp",
+      "issuer": "Harisenin.com",
+      "year": "2025",
+      "published": false,
+      "includeInCv": false
+    }
   ],
   "contact": {
-    "heading": "Let's connect",
-    "text": "Interested in discussing a software engineering role, collaborating on a project, or just saying hello? Reach out through any channel below.",
+    "heading": {
+      "en": "Let's connect",
+      "id": "Mari terhubung"
+    },
+    "text": {
+      "en": "Interested in discussing a Full-Stack, Mobile, or Backend role, collaborating on a project, or saying hello? Reach out directly or download an ATS-ready PDF CV.",
+      "id": "Tertarik mendiskusikan posisi Full-Stack, Mobile, atau Backend, berkolaborasi pada proyek, atau sekadar menyapa? Hubungi saya langsung atau unduh CV PDF standar ATS."
+    },
     "email": "muhamadramadhankamal@gmail.com",
     "links": [
-      { "label": "Email", "value": "muhamadramadhankamal@gmail.com", "url": "mailto:muhamadramadhankamal@gmail.com", "icon": "mail" },
-      { "label": "LinkedIn", "value": "in/muhamad-ramadhan-kamal", "url": "https://www.linkedin.com/in/muhamad-ramadhan-kamal", "icon": "linkedin" },
-      { "label": "GitHub", "value": "@MRamadhanKamal", "url": "https://github.com/MRamadhanKamal", "icon": "github" },
-      { "label": "WhatsApp", "value": "+62 813-1180-6686", "url": "https://wa.me/6281311806686", "icon": "whatsapp" },
-      { "label": "Instagram", "value": "@m__rkml", "url": "https://www.instagram.com/m__rkml", "icon": "instagram" }
+      {
+        "label": "Email",
+        "value": "muhamadramadhankamal@gmail.com",
+        "url": "mailto:muhamadramadhankamal@gmail.com",
+        "icon": "mail"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "in/muhamad-ramadhan-kamal",
+        "url": "https://www.linkedin.com/in/muhamad-ramadhan-kamal",
+        "icon": "linkedin"
+      },
+      {
+        "label": "GitHub",
+        "value": "@MRamadhanKamal",
+        "url": "https://github.com/MRamadhanKamal",
+        "icon": "github"
+      },
+      {
+        "label": "WhatsApp",
+        "value": "+62 813-1180-6686",
+        "url": "https://wa.me/6281311806686",
+        "icon": "whatsapp"
+      },
+      {
+        "label": "Instagram",
+        "value": "@m__rkml",
+        "url": "https://www.instagram.com/m__rkml",
+        "icon": "instagram"
+      }
     ]
   },
-  "footer": "© 2026 Muhamad Ramadhan Kamal. All rights reserved."
+  "footer": {
+    "en": "© 2026 Muhamad Ramadhan Kamal. All rights reserved.",
+    "id": "© 2026 Muhamad Ramadhan Kamal. Hak cipta dilindungi."
+  }
 }
